@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMIRVERSE — Digital Universe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="cursor"></div>
+<div class="cursor-dot"></div>
+
+<nav class="nav">
+  <a class="logo" href="#home">AMIR<span class="dot">.</span>VERSE</a>
+  <button class="menu-toggle" aria-label="Menu">☰</button>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#thoughts">Thoughts</a></li>
+    <li><a href="#connect">Connect</a></li>
+  </ul>
+</nav>
+
+<section id="home" class="section hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="hero-content">
+    <p class="eyebrow">— WELCOME TO MY DIGITAL UNIVERSE —</p>
+    <h1 class="title">AMIR<span class="accent">VERSE</span></h1>
+    <p class="subtitle">A personal digital space documenting my journey through education, leadership, creativity, entrepreneurship, and professional growth.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#projects">Explore Projects</a>
+      <a class="btn ghost" href="#connect">Say Hello</a>
+    </div>
+  </div>
+  <div class="scroll-hint">scroll ↓</div>
+</section>
+
+<section id="about" class="section about">
+  <div class="abstract-grid"></div>
+  <div class="section-inner">
+    <h2 class="section-title">About <span class="accent">Me</span></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p data-edit="about1">I am Amir Rabbani Awwab, a D3 Business Administration student at Politeknik Negeri Padang. I am interested in leadership, human resource development, entrepreneurship, and technology.</p>
+        <p>In my journey, I have been involved in various organizational activities, developed entrepreneurial projects with a team, and gained hands-on experience in professional work environments.</p>
+        <p>For me, every experience is an opportunity to learn, take responsibility, and grow. AMIRVERSE is a personal digital space to document my journey, showcase projects, share experiences, and represent my personal development.</p>
+        <div class="stats">
+          <div><span class="num" data-edit="stat1">∞</span><span class="lbl">Ideas</span></div>
+          <div><span class="num" data-edit="stat2">1</span><span class="lbl">Projects</span></div>
+          <div><span class="num" data-edit="stat3">7</span><span class="lbl">Years</span></div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-photo">
+          <img id="aboutPhoto" src="https://via.placeholder.com/400x500?text=Your+Photo" alt="Amir">
+          <button class="btn ghost" id="changePhotoBtn" style="display:none;margin-top:12px;">Change Photo</button>
+          <input type="file" id="photoInput" accept="image/*" hidden>
+        </div>
+        <div class="orb">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+          <div class="core">A</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="section education">
+  <div class="section-inner">
+    <h2 class="section-title">Edu<span class="accent">cation</span></h2>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-card"><h3>SDIT ALAM AR-ROYYAN</h3><p class="tl-sub">Elementary School</p></div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-card"><h3>MTs Mu'allimin Pakan Sinayan</h3><p class="tl-sub">Junior High School</p></div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-card"><h3>SMAIT ABI Center</h3><p class="tl-sub">Senior High School · Graduated 2024</p></div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-card"><h3>Politeknik Negeri Padang</h3><p class="tl-sub">Diploma III — Business Administration</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="leadership" class="section leadership">
+  <div class="section-inner">
+    <h2 class="section-title">Leader<span class="accent">ship</span></h2>
+    <div class="lead-grid">
+      <div class="lead-card">
+        <h3>OSIS SMAIT ABI Center</h3>
+        <p class="lead-role">Chairperson · High School Period</p>
+      </div>
+      <div class="lead-card">
+        <h3>HMJ Administrasi Niaga — Politeknik Negeri Padang</h3>
+        <ul>
+          <li>2024–2025: Member, Public Relations Department</li>
+          <li>2025–2026: Head, Public Relations Department</li>
+        </ul>
+      </div>
+      <div class="lead-card">
+        <h3>IMABI Wilayah 1</h3>
+        <p class="lead-role">Staff, Public Relations Department, Internal Division · 2025</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section projects">
+  <div class="section-inner">
+    <h2 class="section-title">Pro<span class="accent">jects</span></h2>
+    <div class="proj-grid">
+      <article class="proj" data-tilt>
+        <div class="proj-num">01</div>
+        <h3>SKENA DIGITAL</h3>
+        <p class="proj-role">Founder &amp; Project Manager · Student Entrepreneurship Project</p>
+        <p>Founded as a student entrepreneurship project, Skena Digital is a collaborative digital agency initiative focused on helping small businesses strengthen their online presence through website development and promotional video services. As the Founder and Project Manager, I helped establish the project, manage its direction, and coordinate its activities alongside my team.</p>
+        <p class="proj-focus">Focus: Digital services for small businesses (UMKM) — website development &amp; promotional videos.</p>
+        <span class="tag">Entrepreneurship</span><span class="tag">Web</span><span class="tag">Video</span>
+        <a class="proj-link" href="https://www.instagram.com/skenadigital.id/" target="_blank" rel="noopener">Instagram ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section experience">
+  <div class="section-inner">
+    <h2 class="section-title">Experi<span class="accent">ence</span></h2>
+    <div class="exp-card">
+      <h3>PT Semen Padang</h3>
+      <p class="exp-role">Learning &amp; Development Intern · Human Capital · Learning &amp; People Development (LPD)</p>
+      <p class="exp-period">September – December 2026</p>
+      <p>As a Learning &amp; Development Intern at PT Semen Padang, I gained practical experience in employee training and development activities, administrative support, document management, and organizational learning processes. This internship allowed me to develop my understanding of human resource development, workplace administration, and professional communication.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section gallery">
+  <div class="section-inner">
+    <h2 class="section-title">Galle<span class="accent">ry</span></h2>
+    <div class="gallery-toolbar">
+      <select id="galCat">
+        <option value="all">All</option>
+        <option value="personal">Personal</option>
+        <option value="education">Education</option>
+        <option value="organizations">Organizations</option>
+        <option value="professional">Professional Experience</option>
+        <option value="projects">Projects</option>
+      </select>
+      <button class="btn ghost" id="addPhotoBtn">+ Add Photo</button>
+      <input type="file" id="fileInput" accept="image/*" hidden>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <p class="gallery-note">Photos are stored locally in your browser. Use Add Photo to insert, click a photo to remove.</p>
+  </div>
+</section>
+
+<section id="achievements" class="section achievements" hidden>
+  <div class="section-inner">
+    <h2 class="section-title">Achieve<span class="accent">ments</span></h2>
+    <p class="connect-sub">No achievements listed yet.</p>
+  </div>
+</section>
+
+<section id="thoughts" class="section thoughts">
+  <div class="section-inner">
+    <h2 class="section-title">Thought<span class="accent">s</span></h2>
+    <div class="thought-list">
+      <div class="thought">
+        <div class="thought-date">2026.11.02</div>
+        <h3>Design is not decoration — design is an argument.</h3>
+        <p>Every pixel is a claim. Every animation is evidence. Building interfaces means building belief.</p>
+      </div>
+      <div class="thought">
+        <div class="thought-date">2026.09.18</div>
+        <h3>Abstraction as language.</h3>
+        <p>Abstract forms speak more honestly than words. They do not lie; they only show.</p>
+      </div>
+      <div class="thought">
+        <div class="thought-date">2026.07.05</div>
+        <h3>Code is poetry that executes.</h3>
+        <p>Beauty in software is not in how it looks, but in the invisible structure beneath.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="connect" class="section connect">
+  <div class="section-inner center">
+    <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+    <p class="connect-sub">Got a wild idea? Let's build it together.</p>
+    <div class="connect-links">
+      <a href="mailto:hello@amirverse.com">Email</a>
+      <a href="https://www.instagram.com/skenadigital.id/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#">GitHub</a>
+      <a href="#">X / Twitter</a>
+      <a href="#">LinkedIn</a>
+    </div>
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent (demo)');">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" rows="4" required></textarea>
+      <button class="btn primary" type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 AMIRVERSE — Crafted in the cosmos.</p>
+</footer>
+
+<button class="btn ghost" id="editToggle" style="display:none;position:fixed;bottom:20px;right:20px;z-index:1000;">Edit Mode</button>
+</body>
+</html>
