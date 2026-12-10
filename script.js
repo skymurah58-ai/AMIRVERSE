@@ -161,7 +161,3 @@ photoInput.addEventListener('change', e => {
   r.readAsDataURL(file);
   photoInput.value = '';
 });
-  document.body.style.cursor = 'auto';
-  document.querySelector('.cursor').style.display = 'none';
-  document.querySelector('.cursor-dot').style.display = 'none';
-}
