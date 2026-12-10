@@ -44,7 +44,7 @@ const _origRequire = requireOwner;
 // patch: after owner login show toggle
 const origRequireOwner = requireOwner;
 // redefine by wrapping calls not needed; instead hook
-function enableOwnerUI(){ isOwner=true; sessionStorage.setItem('amirverse_owner','1'); editToggle.style.display='inline-block'; }
+function enableOwnerUI(){ isOwner=true; sessionStorage.setItem('amirverse_owner','1'); editToggle.style.display='inline-block'; changePhotoBtn.style.display='inline-block'; addBtn.style.display='inline-block'; }
 // replace requireOwner usage: call enableOwnerUI on success
 // We'll monkeypatch by redefining requireOwner
 function requireOwner2(){
@@ -133,7 +133,13 @@ fileInput.addEventListener('change', e => {
 });
 renderGallery();
 
-// cursor hover effect
+if (!isOwner) { addBtn.style.display='none'; changePhotoBtn.style.display='none'; editToggle.style.display='none'; }
+ownerBtn.addEventListener('click', () => {
+  if (requireOwner()) {
+    enableOwnerUI();
+    alert('Owner mode active.');
+  }
+});
 document.querySelectorAll('a,button,.proj,.gallery-item').forEach(el => {
   el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
   el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
